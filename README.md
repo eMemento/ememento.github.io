@@ -11,18 +11,46 @@ docs/                          wird von GitHub Pages veröffentlicht
   index.html                   Startseite (derzeit Platzhalter mit Logo)
   impressum/index.html         Impressum, erreichbar unter /impressum/
   datenschutz/index.html       Datenschutzerklärung, erreichbar unter /datenschutz/
+  en/index.html                englische Startseite (/en/)
+  en/legal-notice/index.html   englisches Impressum (/en/legal-notice/)
+  en/privacy/index.html        englische Datenschutzerklärung (/en/privacy/)
   404.html                     erscheint bei unbekannten Adressen
   CNAME                        eigene Domain; nicht löschen, sonst verliert die Seite ihre Adresse
   .nojekyll                    GitHub Pages liefert die Dateien unverändert aus
   assets/css/style.css         Gestaltung; Markenfarben stehen als Variablen am Dateianfang
   assets/img/favicon.svg       Signet als Favicon
   assets/img/apple-touch-icon.png
-  assets/img/og-image.png      Vorschaubild für geteilte Links (1200 × 630)
-  assets/logo/                 Logo-Varianten als SVG (hell, negativ für den Dunkelmodus, Signet)
+  assets/img/og-image.png      Vorschaubild für geteilte Links (1200 × 630), og-image-en.png für die englischen Seiten
+  assets/logo/                 Logo-Varianten als SVG (hell, negativ für den Dunkelmodus, Signet; -en mit englischer Unterzeile)
   assets/fonts/                Jost und Cormorant Garamond als woff2, mit Lizenz (SIL OFL 1.1)
 ```
 
 Alles außerhalb von `docs/` wird nicht veröffentlicht.
+
+## Sprachen
+
+Deutsch liegt an der Wurzel, jede weitere Sprache in einem eigenen Ordner mit ihrem Sprachkürzel (`/en/`).
+Die Adressen sind in der jeweiligen Sprache benannt (`/en/legal-notice/` statt `/en/impressum/`).
+
+| Deutsch | Englisch |
+| --- | --- |
+| `/` | `/en/` |
+| `/impressum/` | `/en/legal-notice/` |
+| `/datenschutz/` | `/en/privacy/` |
+
+Jede Seite enthält:
+
+- `<html lang="…">` passend zur Sprache;
+- `<link rel="alternate" hreflang="…">` auf alle Sprachfassungen und `x-default` auf die deutsche;
+- den Sprachumschalter (`<nav class="sprachen">`) oben rechts, der zur Gegenseite in der anderen Sprache führt.
+  Kein JavaScript und keine automatische Weiterleitung nach Browsersprache.
+
+Rechtlich verbindlich sind Impressum und Datenschutzerklärung auf Deutsch; die Übersetzungen weisen darauf hin.
+Die 404-Seite gibt es nur einmal (GitHub Pages erlaubt nur eine), sie ist zweisprachig.
+
+Neue Sprache: Ordner `docs/<kürzel>/` mit denselben drei Seiten anlegen, in allen Seiten die `hreflang`-Verweise
+und den Umschalter ergänzen und die Tabelle oben erweitern. Für eine übersetzte Logo-Unterzeile die Variante in
+`tools/logo_build.py` des Projektordners ergänzen; Logos nie von Hand bearbeiten.
 
 ## Lizenz
 
@@ -61,8 +89,9 @@ Keine Wildcard-Einträge (`*.ememen.to`) anlegen:
 
 ## Vor dem offiziellen Start
 
-- [ ] Platzhaltertext, `description` und `og:`-Angaben in `docs/index.html` ersetzen
-- [ ] `noindex` in `docs/index.html` entfernen (in `404.html`, Impressum und Datenschutz bleibt es)
+- [ ] Platzhaltertext, `description` und `og:`-Angaben in `docs/index.html` und `docs/en/index.html` ersetzen
+- [ ] `noindex` in `docs/index.html` und `docs/en/index.html` entfernen (in `404.html`, Impressum und Datenschutz bleibt es)
+- [ ] Englische Texte von einer muttersprachlichen Person gegenlesen lassen
 - [x] Impressum und Datenschutzerklärung ergänzen
 - [x] Vorschaubild für geteilte Links (`og:image`) ergänzen
 - [x] Lizenz festlegen (`LICENSE`, siehe Abschnitt „Lizenz“)

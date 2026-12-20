@@ -231,24 +231,6 @@ main.ueber .einleitung {
   margin: 1rem auto 1.5rem;
 }
 
-.wortbild {
-  margin: 1rem 0 1.5rem;
-  text-align: center;
-  font-size: clamp(2.75rem, 2rem + 4vw, 3.75rem);
-  line-height: 1.1;
-}
-
-.wortbild-e {
-  font-family: "Jost", system-ui, sans-serif;
-  font-weight: 300;
-  color: var(--accent);
-}
-
-.wortbild-memento {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-weight: 500;
-}
-
 .farben {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));

@@ -9,6 +9,8 @@ Einfaches HTML und CSS, ohne Build-Schritt, ohne Abhängigkeiten und ohne Anfrag
 ```
 docs/                          wird von GitHub Pages veröffentlicht
   index.html                   Startseite (derzeit Platzhalter mit Logo)
+  impressum/index.html         Impressum, erreichbar unter /impressum/
+  datenschutz/index.html       Datenschutzerklärung, erreichbar unter /datenschutz/
   404.html                     erscheint bei unbekannten Adressen
   CNAME                        eigene Domain; nicht löschen, sonst verliert die Seite ihre Adresse
   .nojekyll                    GitHub Pages liefert die Dateien unverändert aus
@@ -21,6 +23,13 @@ docs/                          wird von GitHub Pages veröffentlicht
 ```
 
 Alles außerhalb von `docs/` wird nicht veröffentlicht.
+
+## Lizenz
+
+Der Quelltext steht unter der [Eclipse Public License 2.0](LICENSE). Davon ausgenommen sind:
+
+- die Schriften in `docs/assets/fonts/`: SIL Open Font License 1.1, die Lizenztexte liegen daneben;
+- Name und Logo von eMemento (`docs/assets/logo/`, Favicon, Touch-Icon und Vorschaubild in `docs/assets/img/`): alle Rechte vorbehalten.
 
 ## Veröffentlichung
 
@@ -53,7 +62,7 @@ Keine Wildcard-Einträge (`*.ememen.to`) anlegen:
 ## Vor dem offiziellen Start
 
 - [ ] Platzhaltertext, `description` und `og:`-Angaben in `docs/index.html` ersetzen
-- [ ] `noindex` in `docs/index.html` entfernen (in `404.html` bleibt es)
-- [ ] Impressum und Datenschutzerklärung ergänzen
+- [ ] `noindex` in `docs/index.html` entfernen (in `404.html`, Impressum und Datenschutz bleibt es)
+- [x] Impressum und Datenschutzerklärung ergänzen
 - [x] Vorschaubild für geteilte Links (`og:image`) ergänzen
-- [ ] Lizenz festlegen (`LICENSE`; die Schriften in `docs/assets/fonts/` bleiben unter SIL OFL 1.1)
+- [x] Lizenz festlegen (`LICENSE`, siehe Abschnitt „Lizenz“)

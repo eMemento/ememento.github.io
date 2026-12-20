@@ -60,6 +60,11 @@ main {
   height: auto;
 }
 
+/* Das englische Logo ist schmaler (kürzere Unterzeile); so bleiben Siegel und Wortmarke gleich groß wie im deutschen. */
+.logo--en {
+  width: min(16.49rem, 67.9vw);
+}
+
 .signet {
   display: block;
   width: 4.5rem;
@@ -103,6 +108,43 @@ p {
   background: var(--accent);
 }
 
+/* Sprachumschalter oben rechts, auf allen Seiten außer 404 */
+body {
+  position: relative;
+}
+
+.sprachen {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  display: flex;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+}
+
+.sprachen a {
+  padding: 0.5rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.sprachen a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.sprachen a[aria-current] {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+}
+
+.zweitsprache {
+  margin-top: 0.75rem;
+}
+
 /* Textseiten (Impressum, Datenschutz) */
 .kopf {
   display: flex;
@@ -138,6 +180,12 @@ main.text h2 {
   font-weight: 500;
   font-size: 1.5rem;
   line-height: 1.25;
+}
+
+main.text .hinweis {
+  margin-bottom: 0.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
 }
 
 main.text p,

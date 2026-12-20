@@ -103,6 +103,50 @@ p {
   background: var(--accent);
 }
 
+/* Textseiten (Impressum, Datenschutz) */
+.kopf {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.kopf a {
+  display: block;
+}
+
+.logo-quer {
+  display: block;
+  width: 11rem;
+  height: auto;
+}
+
+main.text {
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 3rem 1.5rem 4rem;
+  text-align: left;
+}
+
+main.text h1 {
+  margin: 0 0 1.5rem;
+}
+
+main.text h2 {
+  margin: 2.25rem 0 0.5rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+main.text p,
+main.text address {
+  margin: 0;
+  color: var(--text);
+  font-style: normal;
+}
+
 footer {
   border-top: 1px solid var(--line);
   padding: 1.5rem;

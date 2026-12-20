@@ -11,7 +11,7 @@ docs/                          wird von GitHub Pages veröffentlicht
   index.html                   Startseite (derzeit Platzhalter mit Logo)
   impressum/index.html         Impressum, erreichbar unter /impressum/
   datenschutz/index.html       Datenschutzerklärung, erreichbar unter /datenschutz/
-  ueber/index.html             Über eMemento: Name, Zeichen und Farben (/ueber/)
+  ueber/index.html             Über eMemento: Name und Zeichen (/ueber/)
   en/index.html                englische Startseite (/en/)
   en/legal-notice/index.html   englisches Impressum (/en/legal-notice/)
   en/privacy/index.html        englische Datenschutzerklärung (/en/privacy/)

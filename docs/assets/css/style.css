@@ -213,3 +213,74 @@ a:focus-visible {
   outline-offset: 3px;
   border-radius: 2px;
 }
+
+/* Über eMemento: Name und Zeichen */
+main.ueber p + p {
+  margin-top: 0.75rem;
+}
+
+main.ueber .einleitung {
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+
+.zeichen {
+  display: block;
+  width: 7rem;
+  height: auto;
+  margin: 1rem auto 1.5rem;
+}
+
+.wortbild {
+  margin: 1rem 0 1.5rem;
+  text-align: center;
+  font-size: clamp(2.75rem, 2rem + 4vw, 3.75rem);
+  line-height: 1.1;
+}
+
+.wortbild-e {
+  font-family: "Jost", system-ui, sans-serif;
+  font-weight: 300;
+  color: var(--accent);
+}
+
+.wortbild-memento {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+}
+
+.farben {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.farben li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  text-align: center;
+}
+
+.farbfeld {
+  display: block;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgb(128 128 128 / 0.35);
+}
+
+.farbfeld--siegelblau { background: #4E6DA6; }
+.farbfeld--bluetengelb { background: #E3B04B; }
+.farbfeld--bluetenweiss { background: #FBFAF8; }
+.farbfeld--tinte { background: #1E2733; }
+
+.farbwert {
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}

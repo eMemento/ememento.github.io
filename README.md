@@ -11,9 +11,11 @@ docs/                          wird von GitHub Pages veröffentlicht
   index.html                   Startseite (derzeit Platzhalter mit Logo)
   impressum/index.html         Impressum, erreichbar unter /impressum/
   datenschutz/index.html       Datenschutzerklärung, erreichbar unter /datenschutz/
+  ueber/index.html             Über eMemento: Name, Zeichen, Schrift und Farben (/ueber/)
   en/index.html                englische Startseite (/en/)
   en/legal-notice/index.html   englisches Impressum (/en/legal-notice/)
   en/privacy/index.html        englische Datenschutzerklärung (/en/privacy/)
+  en/about/index.html          About eMemento (/en/about/)
   404.html                     erscheint bei unbekannten Adressen
   CNAME                        eigene Domain; nicht löschen, sonst verliert die Seite ihre Adresse
   .nojekyll                    GitHub Pages liefert die Dateien unverändert aus
@@ -37,6 +39,7 @@ Die Adressen sind in der jeweiligen Sprache benannt (`/en/legal-notice/` statt `
 | `/` | `/en/` |
 | `/impressum/` | `/en/legal-notice/` |
 | `/datenschutz/` | `/en/privacy/` |
+| `/ueber/` | `/en/about/` |
 
 Jede Seite enthält:
 
@@ -48,7 +51,7 @@ Jede Seite enthält:
 Rechtlich verbindlich sind Impressum und Datenschutzerklärung auf Deutsch; die Übersetzungen weisen darauf hin.
 Die 404-Seite gibt es nur einmal (GitHub Pages erlaubt nur eine), sie ist zweisprachig.
 
-Neue Sprache: Ordner `docs/<kürzel>/` mit denselben drei Seiten anlegen, in allen Seiten die `hreflang`-Verweise
+Neue Sprache: Ordner `docs/<kürzel>/` mit denselben vier Seiten anlegen, in allen Seiten die `hreflang`-Verweise
 und den Umschalter ergänzen und die Tabelle oben erweitern. Für eine übersetzte Logo-Unterzeile die Variante in
 `tools/logo_build.py` des Projektordners ergänzen; Logos nie von Hand bearbeiten.
 
@@ -90,7 +93,7 @@ Keine Wildcard-Einträge (`*.ememen.to`) anlegen:
 ## Vor dem offiziellen Start
 
 - [ ] Platzhaltertext, `description` und `og:`-Angaben in `docs/index.html` und `docs/en/index.html` ersetzen
-- [ ] `noindex` in `docs/index.html` und `docs/en/index.html` entfernen (in `404.html`, Impressum und Datenschutz bleibt es)
+- [ ] `noindex` in `docs/index.html`, `docs/en/index.html`, `docs/ueber/` und `docs/en/about/` entfernen (in `404.html`, Impressum und Datenschutz bleibt es)
 - [ ] Englische Texte von einer muttersprachlichen Person gegenlesen lassen
 - [x] Impressum und Datenschutzerklärung ergänzen
 - [x] Vorschaubild für geteilte Links (`og:image`) ergänzen
